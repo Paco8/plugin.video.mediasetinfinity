@@ -1,0 +1,41 @@
+{
+  "_ayuda": "El login ya está implementado en resources/lib/auth.py (Gigya + reto saptcha + IDM de Mediaset). Quedan por rellenar live, catalog, children, search y stream con las peticiones reales de la web (el catálogo usa un cliente GraphQL con cabeceras 'authorization: Bearer <beToken>' y 'x-m-sid'; la reproducción usa playback/v3.0/check y un servicio SMIL). Mientras un valor esté vacío, el addon avisará de qué falta.",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+  "live": {
+    "url": "",
+    "items_path": "items",
+    "id_field": "id",
+    "title_field": "title",
+    "thumb_field": "image"
+  },
+  "catalog": {
+    "url": "",
+    "items_path": "items",
+    "id_field": "id",
+    "title_field": "title",
+    "thumb_field": "image",
+    "plot_field": "description",
+    "is_folder_field": "has_children"
+  },
+  "children": {
+    "url": "https://REEMPLAZAR/{id}",
+    "items_path": "items",
+    "id_field": "id",
+    "title_field": "title",
+    "thumb_field": "image",
+    "plot_field": "description",
+    "is_folder_field": "has_children"
+  },
+  "search": {
+    "url": "",
+    "query_param": "q",
+    "items_path": "items"
+  },
+  "stream": {
+    "url": "https://REEMPLAZAR/{id}",
+    "manifest_path": "url",
+    "protocol_path": "protocol",
+    "license_url_path": "license_url",
+    "license_headers_path": "license_headers"
+  }
+}

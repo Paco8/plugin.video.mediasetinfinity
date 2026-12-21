@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es_ES\n"
+
+msgctxt "#30000"
+msgid "Cuenta"
+msgstr "Cuenta"
+
+msgctxt "#30001"
+msgid "Correo electrónico"
+msgstr "Correo electrónico"
+
+msgctxt "#30002"
+msgid "Contraseña"
+msgstr "Contraseña"
+
+msgctxt "#30003"
+msgid "Avanzado"
+msgstr "Avanzado"
+
+msgctxt "#30004"
+msgid "Registro de depuración"
+msgstr "Registro de depuración"
+
+msgctxt "#30010"
+msgid "Directos"
+msgstr "Directos"
+
+msgctxt "#30011"
+msgid "Programas y series"
+msgstr "Programas y series"
+
+msgctxt "#30012"
+msgid "Buscar"
+msgstr "Buscar"
+
+msgctxt "#30013"
+msgid "Ajustes"
+msgstr "Ajustes"
+
+msgctxt "#30016"
+msgid "Siguiente página"
+msgstr "Siguiente página"
+
+msgctxt "#30017"
+msgid "Temporada"
+msgstr "Temporada"
+
+msgctxt "#30018"
+msgid "Series"
+msgstr "Series"
+
+msgctxt "#30019"
+msgid "Sin resultados"
+msgstr "Sin resultados"
+
+msgctxt "#30020"
+msgid "Cerrar sesión"
+msgstr "Cerrar sesión"
+
+msgctxt "#30021"
+msgid "¿Cerrar la sesión y borrar los datos de acceso guardados por el addon?"
+msgstr "¿Cerrar la sesión y borrar los datos de acceso guardados por el addon?"
+
+msgctxt "#30022"
+msgid "¿Borrar también el correo y la contraseña guardados en los ajustes? Si no, el addon volverá a iniciar sesión solo la próxima vez."
+msgstr "¿Borrar también el correo y la contraseña guardados en los ajustes? Si no, el addon volverá a iniciar sesión solo la próxima vez."
+
+msgctxt "#30023"
+msgid "Sesión cerrada. Se han borrado también el correo y la contraseña."
+msgstr "Sesión cerrada. Se han borrado también el correo y la contraseña."
+
+msgctxt "#30024"
+msgid "Sesión cerrada. El correo y la contraseña de los ajustes se conservan."
+msgstr "Sesión cerrada. El correo y la contraseña de los ajustes se conservan."
