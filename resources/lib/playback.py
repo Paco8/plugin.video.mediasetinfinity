@@ -107,6 +107,10 @@ def get_stream(http, auth, content_id, stream_type="VOD", user_agent=None):
         raise PlaybackError("No hay sesión iniciada")
     sel = playback_check(http, be, auth.sid, content_id, stream_type)
     params = {k: sel[k] for k in SMIL_QUERY_KEYS if k in sel}
+    # Algunos vídeos (p. ej. noticias) usan link-ott-prod.mediaset.net/smil, que exige además publicUrl
+    # (responde HTTP 400 sin él). Comprobado con mediaset_noticias_test.py.
+    if sel.get("publicUrl"):
+        params = {k: v for k, v in sel.items() if k != "url"}
     try:
         r = http.get(sel["url"], params=params, timeout=TIMEOUT, headers={
             "Authorization": basic_auth(be), "Origin": SITE, "Referer": SITE + "/"})
