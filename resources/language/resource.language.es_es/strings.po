@@ -4,47 +4,47 @@ msgstr ""
 "Language: es_ES\n"
 
 msgctxt "#30000"
-msgid "Cuenta"
+msgid "Account"
 msgstr "Cuenta"
 
 msgctxt "#30001"
-msgid "Correo electrónico"
+msgid "E-mail"
 msgstr "Correo electrónico"
 
 msgctxt "#30002"
-msgid "Contraseña"
+msgid "Password"
 msgstr "Contraseña"
 
 msgctxt "#30003"
-msgid "Avanzado"
+msgid "Advanced"
 msgstr "Avanzado"
 
 msgctxt "#30004"
-msgid "Registro de depuración"
+msgid "Debug logging"
 msgstr "Registro de depuración"
 
 msgctxt "#30010"
-msgid "Directos"
+msgid "Live TV"
 msgstr "Directos"
 
 msgctxt "#30011"
-msgid "Programas y series"
+msgid "Shows and series"
 msgstr "Programas y series"
 
 msgctxt "#30012"
-msgid "Buscar"
+msgid "Search"
 msgstr "Buscar"
 
 msgctxt "#30013"
-msgid "Ajustes"
+msgid "Settings"
 msgstr "Ajustes"
 
 msgctxt "#30016"
-msgid "Siguiente página"
+msgid "Next page"
 msgstr "Siguiente página"
 
 msgctxt "#30017"
-msgid "Temporada"
+msgid "Season"
 msgstr "Temporada"
 
 msgctxt "#30018"
@@ -52,25 +52,61 @@ msgid "Series"
 msgstr "Series"
 
 msgctxt "#30019"
-msgid "Sin resultados"
+msgid "No results"
 msgstr "Sin resultados"
 
 msgctxt "#30020"
-msgid "Cerrar sesión"
+msgid "Sign out"
 msgstr "Cerrar sesión"
 
 msgctxt "#30021"
-msgid "¿Cerrar la sesión y borrar los datos de acceso guardados por el addon?"
+msgid "Sign out and delete the access data stored by the add-on?"
 msgstr "¿Cerrar la sesión y borrar los datos de acceso guardados por el addon?"
 
 msgctxt "#30022"
-msgid "¿Borrar también el correo y la contraseña guardados en los ajustes? Si no, el addon volverá a iniciar sesión solo la próxima vez."
+msgid "Also delete the e-mail and password saved in the settings? Otherwise the add-on will sign in again by itself next time."
 msgstr "¿Borrar también el correo y la contraseña guardados en los ajustes? Si no, el addon volverá a iniciar sesión solo la próxima vez."
 
 msgctxt "#30023"
-msgid "Sesión cerrada. Se han borrado también el correo y la contraseña."
+msgid "Signed out. The e-mail and password have also been deleted."
 msgstr "Sesión cerrada. Se han borrado también el correo y la contraseña."
 
 msgctxt "#30024"
-msgid "Sesión cerrada. El correo y la contraseña de los ajustes se conservan."
+msgid "Signed out. The e-mail and password in the settings have been kept."
 msgstr "Sesión cerrada. El correo y la contraseña de los ajustes se conservan."
+
+msgctxt "#30025"
+msgid "Movies"
+msgstr "Cine"
+
+msgctxt "#30026"
+msgid "Movies to rent"
+msgstr "Cine en alquiler"
+
+msgctxt "#30027"
+msgid "Documentaries"
+msgstr "Documentales"
+
+msgctxt "#30028"
+msgid "News and sport"
+msgstr "Informativos y Deportes"
+
+msgctxt "#30029"
+msgid "Next: %s"
+msgstr "A continuación: %s"
+
+msgctxt "#30030"
+msgid "Incomplete configuration"
+msgstr "Configuración incompleta"
+
+msgctxt "#30031"
+msgid "Edit the add-on's resources/endpoints.json."
+msgstr "Edita resources/endpoints.json del addon."
+
+msgctxt "#30032"
+msgid "Could not sign in:"
+msgstr "No se pudo iniciar sesión:"
+
+msgctxt "#30033"
+msgid "Error: %s"
+msgstr "Error: %s"

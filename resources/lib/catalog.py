@@ -33,11 +33,12 @@ IMG_BASE = "https://img-prod-api2.mediasetplay.mediaset.it/api/images/%s/v5/esp/
 TIMEOUT = 25
 
 # (título, id del listado) — del menú "A la carta" de la web. Solo "Cine" está verificado con una captura.
+# (id de la cadena traducible, id del listado)
 LISTINGS = [
-    ("Cine", "5K9iPYslnBNd5zwROFPIhh"),
-    ("Cine en alquiler", "6PHwEls0yEwZ9Hjyka5O2p"),
-    ("Documentales", "3yFbVNATdp5EhnjasrpumN"),
-    ("Informativos y Deportes", "6M7jPbhEtMAKH7cWFQDVT1"),
+    (30025, "5K9iPYslnBNd5zwROFPIhh"),
+    (30026, "6PHwEls0yEwZ9Hjyka5O2p"),
+    (30027, "3yFbVNATdp5EhnjasrpumN"),
+    (30028, "6M7jPbhEtMAKH7cWFQDVT1"),
 ]
 PLAYABLE_TYPES = ("movie",)
 

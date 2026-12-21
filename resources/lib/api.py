@@ -191,4 +191,6 @@ class MediasetAPI(object):
                                                    "invitado" if self.auth.is_anonymous else "con cuenta"))
             raise ApiError(msg)
         except PlaybackError as e:
+            if getattr(e, "detail", ""):
+                _log("Detalle del error de vídeo (%s): %s" % (item_id, e.detail))
             raise ApiError(str(e))

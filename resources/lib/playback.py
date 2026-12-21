@@ -113,7 +113,10 @@ def get_stream(http, auth, content_id, stream_type="VOD", user_agent=None):
     except requests.RequestException as e:
         raise PlaybackError("Error de red al pedir el vídeo: %s" % e)
     if r.status_code >= 400:
-        raise PlaybackError("El servicio de vídeo respondió HTTP %s" % r.status_code)
+        err = PlaybackError("El servicio de vídeo respondió HTTP %s" % r.status_code)
+        err.detail = "assetTypes=%s formats=%s respuesta=%s" % (
+            params.get("assetTypes"), params.get("formats"), " ".join((r.text or "").split())[:900])
+        raise err
     url, protected, tr = parse_smil(r.text)
     if not url:
         raise PlaybackError("El SMIL no indica la dirección del vídeo")

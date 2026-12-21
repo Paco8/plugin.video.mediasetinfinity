@@ -180,10 +180,10 @@ def do_logout(api):
 
 def root():
     for title, list_id in LISTINGS[:1]:
-        add_dir(title, action="listing", id=list_id)
+        add_dir(tr(title), action="listing", id=list_id)
     add_dir(tr(30018), action="seriescats")
     for title, list_id in LISTINGS[1:]:
-        add_dir(title, action="listing", id=list_id)
+        add_dir(tr(title), action="listing", id=list_id)
     add_dir(tr(30010), action="live")
     add_dir(tr(30012), action="search")
     add_dir(tr(30013), action="settings")
@@ -245,7 +245,7 @@ def router(params):
                 label = "%s  -  %s" % (ch["title"], ch["now"]) if ch["now"] else ch["title"]
                 if ch["premium"]:
                     label = "[COLOR gold][%s] %s[/COLOR]" % (ch["premium"], label)
-                plot = ch["plot"] + ("\n\nA continuación: %s" % ch["next"] if ch["next"] else "")
+                plot = ch["plot"] + ("\n\n" + tr(30029) % ch["next"] if ch["next"] else "")
                 add_video(label, ch["code"], plot=plot.strip(), live=True)
             xbmcplugin.endOfDirectory(HANDLE)
         elif action == "listing":
@@ -270,9 +270,9 @@ def router(params):
         elif action == "play":
             play(api, params["id"], params.get("live") == "1")
     except NotConfigured as e:
-        xbmcgui.Dialog().ok("Configuración incompleta", "%s\n\nEdita resources/endpoints.json del addon." % e)
+        xbmcgui.Dialog().ok(tr(30030), "%s\n\n%s" % (e, tr(30031)))
     except AuthError as e:
-        xbmcgui.Dialog().ok("Mediaset Infinity", "No se pudo iniciar sesión:\n%s" % e)
+        xbmcgui.Dialog().ok("Mediaset Infinity", "%s\n%s" % (tr(30032), e))
     except ApiError as e:
         if "Sesión" in str(e):
             api.auth.invalidate()  # el próximo intento renovará con el login_token
@@ -280,7 +280,7 @@ def router(params):
         xbmcgui.Dialog().notification("Mediaset Infinity", str(e), xbmcgui.NOTIFICATION_ERROR, 6000)
     except Exception as e:  # red, JSON, etc.
         xbmc.log("[MediasetInfinityES] Error: %r" % e, xbmc.LOGERROR)
-        xbmcgui.Dialog().notification("Mediaset Infinity", "Error: %s" % e, xbmcgui.NOTIFICATION_ERROR, 6000)
+        xbmcgui.Dialog().notification("Mediaset Infinity", tr(30033) % e, xbmcgui.NOTIFICATION_ERROR, 6000)
 
 
 if __name__ == "__main__":
