@@ -2,7 +2,7 @@
 
 Addon **no oficial** para ver en Kodi los contenidos de [Mediaset Infinity España](https://www.mediasetinfinity.es/) (antes Mitele): televisión a la carta y canales en directo.
 
-> Este addon lo ha escrito **Claude**, una inteligencia artificial de Anthropic, con ayuda de un humano.
+> Este addon lo ha escrito **Claude**, una inteligencia artificial de Anthropic, con ayuda de un asistente humano.
 
 No tiene relación con Mediaset España ni con Kodi. No es válido para el servicio de Italia.
 
@@ -23,10 +23,19 @@ No tiene relación con Mediaset España ni con Kodi. No es válido para el servi
 
 ## Instalación
 
-1. Consigue el archivo `plugin.video.mediasetinfinity-X.Y.Z.zip`.
-2. En Kodi, permite los **orígenes desconocidos** en *Ajustes → Sistema → Add-ons*.
-3. Entra en *Add-ons → Instalar desde un archivo zip* y elige el archivo.
-4. El addon aparecerá en *Add-ons de vídeo* como **Mediaset Infinity España**.
+Antes de empezar, permite los **orígenes desconocidos** en Kodi, en *Ajustes → Sistema → Add-ons*.
+
+### Instalación manual
+
+1. En la página del proyecto en GitHub, pulsa el botón verde **Code** y elige **Download ZIP**.
+2. En Kodi, entra en *Add-ons → Instalar desde un archivo zip* y elige el archivo descargado.
+3. El addon aparecerá en *Add-ons de vídeo* como **Mediaset Infinity España**.
+
+### Instalación por repositorio
+
+- Añade esta URL como fuente en Kodi: `https://paco8.github.io/kodi-repo/`
+- En addons selecciona la opción _Instalar desde un archivo zip_ e instala desde la fuente anterior el paquete **repository.spain**
+- Ahora en _Instalar desde repositorio_ entra en _Spain OTT repository_, _Addons de vídeo_ e instala **Mediaset Infinity España**
 
 ## Configuración
 
@@ -80,3 +89,7 @@ Antes de publicar un log, revisa que no contenga datos personales.
 - El correo y la contraseña se guardan en los ajustes del addon, en tu equipo y **sin cifrar**.
 - La sesión se guarda en el archivo `session.json`, en la carpeta de datos del addon. **No lo compartas**: permite acceder a tu cuenta.
 - El addon usa tus datos para iniciar sesión en los servicios de Mediaset (incluido su proveedor de acceso, Gigya).
+
+## Invita a un café
+
+Si disfrutas del addon, no te cortes: [invita a un café al asistente humano](https://www.buymeacoffee.com/addons) que lo ha hecho posible.
