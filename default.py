@@ -11,6 +11,7 @@ import xbmcplugin
 
 from resources.lib.api import ApiError, AuthError, MediasetAPI, NotConfigured
 from resources.lib.catalog import LISTINGS
+from resources.lib.customdialog import show_donation_dialog
 
 ADDON = xbmcaddon.Addon()
 HANDLE = int(sys.argv[1])
@@ -188,6 +189,8 @@ def root():
     add_dir(tr(30012), action="search")
     add_dir(tr(30013), action="settings")
     add_dir(tr(30020), action="logout")
+    # No es una carpeta: solo abre un diálogo
+    xbmcplugin.addDirectoryItem(HANDLE, url(action="donate"), xbmcgui.ListItem(label=tr(30034)), False)
     xbmcplugin.endOfDirectory(HANDLE)
 
 
@@ -232,6 +235,8 @@ def router(params):
         return root()
     if action == "settings":
         return ADDON.openSettings()
+    if action == "donate":
+        return show_donation_dialog()
 
     api = MediasetAPI()
     try:

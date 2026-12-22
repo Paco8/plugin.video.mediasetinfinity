@@ -110,3 +110,11 @@ msgstr "No se pudo iniciar sesión:"
 msgctxt "#30033"
 msgid "Error: %s"
 msgstr "Error: %s"
+
+msgctxt "#30034"
+msgid "Buy the human assistant a coffee"
+msgstr "Invita a un café al asistente humano"
+
+msgctxt "#30451"
+msgid "If you enjoy this add-on, you can buy the human assistant a coffee. Scan the code or visit:"
+msgstr "Si te gusta el addon, puedes invitar a un café al asistente humano que lo ha hecho posible. Escanea el código o visita:"

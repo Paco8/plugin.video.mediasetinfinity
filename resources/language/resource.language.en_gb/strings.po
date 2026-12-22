@@ -110,3 +110,11 @@ msgstr ""
 msgctxt "#30033"
 msgid "Error: %s"
 msgstr ""
+
+msgctxt "#30034"
+msgid "Buy the human assistant a coffee"
+msgstr ""
+
+msgctxt "#30451"
+msgid "If you enjoy this add-on, you can buy the human assistant a coffee. Scan the code or visit:"
+msgstr ""
